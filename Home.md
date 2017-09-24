@@ -1,8 +1,12 @@
 >fit  
 -------------------------------------------------------------------------------  
-  Purpose  
-   Search a file for one or more patterns.  
- Optionally display lines occurring prior and/or after each line containing a pattern.   
+  Purpose:
+              Search a file for one or more patterns.  
+   
+Options:
+             Display one to nine lines occurring prior to each line containing a pattern.  
+             Display one to nine lines occurring after each line containing a pattern.  
+             Display one to nine lines occurring prior to and after each line containing a pattern.   
  
    Usage  
   
