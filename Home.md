@@ -9,7 +9,8 @@ Options:
              Display one to nine lines occurring after each line containing a pattern.  
              Display one to nine lines occurring prior to and after each line containing a pattern.   
  
-   Usage:
+   Usage:  
+
              fit pattern filename integer[e,l] [on,*] [off]  
              fit -1          filename integer[e,l] [on,*] [off]  
              fit -1          filename  
