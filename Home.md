@@ -11,7 +11,7 @@ Options:
              Display zero to nine lines occurring after each line containing a pattern.  
              Display zero to nine lines occurring prior to and after each line containing a pattern.   
  
-   Usage:  
+   Usage:  From a C compiled fit.c
 
              fit pattern filename integer[e,l] [on,*] [off]  
              fit -1          filename integer[e,l] [on,*] [off]  
