@@ -2,7 +2,7 @@
 -------------------------------------------------------------------------------  
   Purpose:
               Search a file for one or more patterns.  
-              Send output to standard out using fputs.
+                      Send output to standard out using fputs.
    
 Options:  
   
